@@ -11,7 +11,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'v0 App',
+  title: 'Mehu X Apurba',
   description: 'Created with v0',
   generator: 'v0.app',
   icons: {
